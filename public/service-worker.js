@@ -1,6 +1,6 @@
 // Service Worker for Portfolio
-const CACHE_NAME = 'portfolio-cache-v3';
-const ASSETS_CACHE_NAME = 'portfolio-assets-cache-v3';
+const CACHE_NAME = 'portfolio-cache-v4';
+const ASSETS_CACHE_NAME = 'portfolio-assets-cache-v4';
 
 // Never cache index.html or navigation — only cache hashed assets
 const assetsToCache = [];
@@ -28,6 +28,14 @@ self.addEventListener('fetch', event => {
     event.request.url.includes('/api')
   ) {
     return fetch(event.request);
+  }
+
+  // Navigations: network first, so a new deploy is never hidden behind a stale cached page
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      fetch(event.request).catch(() => caches.match('/index.html'))
+    );
+    return;
   }
 
   event.respondWith(
