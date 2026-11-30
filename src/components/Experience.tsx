@@ -20,20 +20,22 @@ const experiences: ExperienceItem[] = [
     description: "Owning live operations for a mobile game title at a game development services company — managing seasonal deployments, monetisation systems, and cross-functional defect resolution on iOS and Android.",
     achievements: [
       "Own end-to-end LiveOps on a mobile title with 50M+ lifetime downloads and 24K daily active users.",
-      "Owned end-to-end live operations for two consecutive seasons — managing 10 production deployments, 6 LTBs, 4 Trading Posts, and full Legendary, Mythic, Rider, and Atlas branch suites on iOS and Android.",
+      "Owned end-to-end live operations for four consecutive seasons — managing 10 production deployments, 6 LTBs, 4 Trading Posts, and full Legendary, Mythic, Rider, and Atlas branch suites on iOS and Android.",
+      "Redesigned Limited Time Branch (LTB) pricing and rune structure using historical performance data, driving a 56.34% increase in seasonal currency spend and 12.67% more participating users at a 35.91% lower entry cost, season over season.",
       "Identified and mitigated a $20,000 revenue risk through impact analysis of Tower Instance configurations during a live Fortification event prize programme.",
       "Resolved a monetisation-critical gacha defect (missing Festive Dragon shards from Draconic Chests) affecting chest revenue — root cause identified and deployed to production without escalation.",
       "Designed an automated CSV batch script delivering a 45× reduction in manual processing time (15 min → 20 sec); adopted team-wide.",
-      "Conducted structured impact analysis on a proposed XP Booster feature — identified unmitigable progression risks and recommended against implementation, preventing a disruptive release from entering the development pipeline."
+      "Conducted structured impact analysis on a proposed XP Booster feature — identified an unmitigable matchmaking dependency at the core of the game loop and recommended against implementation, preventing a disruptive release from entering the development pipeline."
     ]
   },
   {
     company: "Blkbox AI",
     role: "Product Manager",
-    period: "2023 - 04/2024",
-    description: "Leading product development for a hybrid casual game, focusing on innovative gameplay mechanics and user experiences.",
+    period: "02/2024 - 04/2025",
+    description: "Led product development for a hybrid casual game, focusing on innovative gameplay mechanics and user experiences.",
     achievements: [
-      "Launched Gate Runner Mobile Game  within 5 months, achieving 10,000 downloads post-launch.",
+      "Built the product team from scratch: wrote the job descriptions, ran the interviews and hired a developer, an artist and a game designer.",
+      "Launched a hybrid-casual gate-runner mobile game within 5 months, reaching 50,000 installs at a $0.80 CPI across iOS and Android.",
       "Improved player D1 retention from 10% to 18% within two months by refining game controls and enhancing level design for smoother gameplay.",
       "Analyzed and optimized core loop and level design, increasing level completion rates by 7%."
     ]
@@ -41,23 +43,25 @@ const experiences: ExperienceItem[] = [
   {
     company: "AURA",
     role: "Product Manager",
-    period: "2022 - 2023",
+    period: "05/2023 - 11/2023",
     description: "Managed the development of Web3 gaming marketplace with focus on blockchain integration and NFTs.",
     achievements: [
       "Optimized the website's featured games section, leading to a 5% increase in click-through rates (CTR) and improved user engagement",
       "Successfully implemented a dedicated 'Drops' page on the website, resulting in a notable 7% increase in user engagement time",
-      "Established partnerships with 3 major blockchain networks, expanding platform reach"
+      "Launched Creator Profile, opening the marketplace from curated drops to user-generated NFT collections, which led to a partnership with Galactico Manager"
     ]
   },
   {
     company: "FanClash",
     role: "Product Manager",
-    period: "2021 - 2022",
+    period: "04/2022 - 04/2023",
     description: "Led product strategy for fantasy esports platform focusing on user acquisition, retention, and monetization.",
     achievements: [
-      "Created 'Fantasy With EStars' feature that drove 20% increase in fill rate",
+      "Launched 'Fantasy With EStars' in partnership with esports teams, hitting a 90% contest fill rate",
+      "Led a cross-functional pod of 10+ across design, engineering and marketing",
       "Revamped team creation flow to increase conversion rate by 5%",
-      "Performed extensive user research to improve engagement of boosters, resulting in a 10% increase in usage"
+      "Performed extensive user research to improve engagement of boosters, resulting in a 10% increase in usage",
+      "Increased adoption of Expert Opinion and Player Stats features by 15% through funnel analysis and repositioning entry points"
     ]
   },
   {
@@ -66,6 +70,8 @@ const experiences: ExperienceItem[] = [
     period: "07/2021 - 03/2022",
     description: "Developed educational AR games for children, focusing on learning through interactive play.",
     achievements: [
+      "Sole PM shipping 3 games in 6 months across design, art and engineering",
+      "Wrote PRDs for Plugo Animals features to hold stakeholder alignment across design and engineering",
       "Developed Tacto Electronics Game, reaching 1K+ downloads in first month",
       "Created adaptive difficulty system, improving session length by 40%",
       "Analyzed Tacto Electronics Game to diagnose drop-offs and increase level completion rate by 5%"
@@ -79,16 +85,27 @@ const experiences: ExperienceItem[] = [
     achievements: [
       "Built math games that increased engagement by 23%",
       "Developed game framework that reduced development time by 35%",
-      "Designed, developed, and launched English games on Android/iOS/Web"
+      "Designed, developed, and launched English games on Android/iOS/Web, including a new English Curriculum that drove a 60% increase in engagement"
+    ]
+  },
+  {
+    company: "Suventure Services",
+    role: "Software Engineer",
+    period: "07/2018 - 07/2019",
+    description: "Built features for an indoor cycle training app at a services company, for a Finland-based client.",
+    achievements: [
+      "Increased user engagement by 5% by building the Nearby Players List",
+      "Built Bluetooth connectivity for an indoor cycle training app"
     ]
   },
   {
     company: "Nukebox Studios",
     role: "Game Developer",
-    period: "2017 - 2019",
+    period: "03/2017 - 06/2018",
     description: "Developed mobile F2P games with focus on casual gaming market and monetization strategies.",
     achievements: [
-      "Co-developed Food Truck Chef, which was Google Play Game of the Year 2017",
+      "Designed the architecture for and co-developed Food Truck Chef, a Google Play Game of the Year 2017 and Editor's Choice title",
+      "Led the Food Truck Chef port to Facebook GameRoom, coordinating release across marketing, QA and management",
       "Implemented A/B testing framework that improved monetization by 28%",
       "Optimized game performance, reducing load times by 40% and improving retention"
     ]
@@ -156,7 +173,7 @@ const Experience = () => {
                     <p className="text-white/70 text-sm mb-4">{exp.description}</p>
                     
                     <div className={`overflow-hidden transition-all duration-300 ${
-                      expandedIndex === index ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0'
+                      expandedIndex === index ? 'max-h-[1400px] opacity-100' : 'max-h-0 opacity-0'
                     }`}>
                       <h5 className="font-medium text-white mb-2 mt-2">Key Achievements:</h5>
                       <ul className="space-y-2">

@@ -19,6 +19,12 @@ interface SkillCategory {
 
 const certifications: Certification[] = [
   {
+    title: "AI for Product Management",
+    issuer: "Pendo.io",
+    date: "May 2025",
+    icon: <Award size={16} />
+  },
+  {
     title: "Product Launches Micro-Certification (PRLC)™",
     issuer: "Product School",
     date: "",

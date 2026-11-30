@@ -20,7 +20,7 @@ const projects: Project[] = [
     title: "Cosmo Sprint",
     company: "Blkbox AI",
     description: "A hybrid casual mobile game featuring procedurally generated levels and adaptive difficulty based on player behavior.",
-    metric: "10K downloads · D1 retention 10% → 18%",
+    metric: "50K installs · D1 retention 10% → 18%",
     image: "/Images/CosmoSprint-Thumbnail.png",
     technologies: ["Unity", "AI", "Procedural Generation", "Mobile"],
     videoUrl: "/Videos/CosmoSprint.mp4"
@@ -29,7 +29,7 @@ const projects: Project[] = [
     title: "FanClash",
     company: "FanClash",
     description: "A fantasy esports platform allowing users to create teams of professional esports players and compete based on performance.",
-    metric: "Fill rate ↑20% · Conversion ↑5%",
+    metric: "90% contest fill rate · Conversion ↑5%",
     image: "/Images/FanClash-Thumbnail.png",
     technologies: ["React", "Node.js", "Real-time Data", "Esports API"],
     videoUrl: "/Videos/FanClash.mp4"
@@ -47,7 +47,7 @@ const projects: Project[] = [
     title: "Food Truck Chef",
     company: "Nukebox Studios",
     description: "A time-management cooking game where players manage food trucks, serving customers and upgrading equipment.",
-    metric: "Google Play Game of Year 2017",
+    metric: "Google Play Game of the Year 2017 · Editor's Choice",
     image: "/Images/FoodTruckChef-Thumbnail.jpg",
     technologies: ["Unity", "F2P", "Mobile Game Design", "Monetization"],
     videoUrl: "/Videos/FoodTruckChef.mp4"
