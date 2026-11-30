@@ -1,19 +1,19 @@
-# Rahul Ohri — Portfolio
+# Rahul Ohri: Portfolio
 
 **Live site:** https://rahulohri.com
 
-Personal portfolio for Rahul Ohri — Product Manager and Game Developer with 9+ years of experience shipping mobile games and consumer products.
+Source for rahulohri.com, the portfolio of Rahul Ohri, a Product Manager with 11+ years in the gaming industry.
 
 ---
 
 ## Tech Stack
 
-- **React 18** + **TypeScript** — SPA with React Router v6
-- **Vite 6** (SWC) — build tool with manual code splitting
-- **Tailwind CSS 3** + **shadcn/ui** — cyberpunk design system
-- **Direct contact links** — mailto, LinkedIn, GitHub and Steam (no contact form)
-- **TanStack React Query** — server state and caching
-- **react-markdown** + **react-pdf** — blog content rendering
+- **React 18** + **TypeScript**: SPA with React Router v6
+- **Vite 6** (SWC): build tool with manual code splitting
+- **Tailwind CSS 3** + **shadcn/ui**: cyberpunk design system
+- **Direct contact links**: mailto, LinkedIn, GitHub and Steam (no contact form)
+- **TanStack React Query**: server state and caching
+- **react-markdown** + **react-pdf**: blog content rendering
 
 ---
 

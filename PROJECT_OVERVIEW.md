@@ -100,7 +100,7 @@ Portfolio/
 ### 2. About
 - Profile image with scan-line overlay and grid effect
 - Bio highlights: 11+ years in the gaming industry (stated as one undivided figure)
-- Companies: Blkbox AI, AURA, FanClash, Playshifu, SplashLearn, Nukebox Studios
+- Companies: JetSynthesys, Blkbox AI, AURA, FanClash, Playshifu, SplashLearn, Suventure Services, Nukebox Studios
 - 6 core skill cards: Game Design, Data Analytics, Product Strategy, Web3 & Mobile, Innovation, Team Leadership
 
 ### 3. Experience (Timeline)
@@ -108,12 +108,14 @@ Expandable timeline cards, most recent first:
 
 | Company | Role | Period |
 |---|---|---|
-| Blkbox AI | Product Manager | 2023–Present |
-| AURA | Product Manager | 2022–2023 |
-| FanClash | Product Manager | 2021–2022 |
+| JetSynthesys | Product Manager | 09/2025–Present |
+| Blkbox AI | Product Manager | 02/2024–04/2025 |
+| AURA | Product Manager | 05/2023–11/2023 |
+| FanClash | Product Manager | 04/2022–04/2023 |
 | Playshifu | Games Product Manager | 07/2021–03/2022 |
 | SplashLearn | Senior Software Engineer | 07/2019–07/2021 |
-| Nukebox Studios | Game Developer | 2017–2019 |
+| Suventure Services | Software Engineer | 07/2018–07/2019 |
+| Nukebox Studios | Game Developer | 03/2017–06/2018 |
 
 ### 4. Projects (Gallery)
 9 featured projects with video demo modals:
@@ -121,7 +123,7 @@ Expandable timeline cards, most recent first:
 - Cosmo Sprint (Blkbox AI)
 - FanClash (esports fantasy)
 - Tacto Electronics (AR education)
-- Food Truck Chef *(Google Play Game of Year 2017)*
+- Food Truck Chef *(Google Play Game of the Year 2017 and Editor's Choice)*
 - Web3 Gaming Marketplace (AURA)
 - Adaptive Math Games (SplashLearn)
 - Bring Me Home, One Man Army (Nukebox)
