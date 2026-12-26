@@ -25,7 +25,7 @@ try {
     host,
     user: VITE_FTP_USER,
     password: VITE_FTP_PASSWORD,
-    secure: false,
+    secure: true, // plain FTP sends the password as readable text
   });
 
   console.log('Connected to FTP server');
@@ -35,6 +35,7 @@ try {
   console.log('Deploy complete!');
 } catch (err) {
   console.error('Deploy failed:', err);
+  console.error('If the certificate was rejected, set VITE_FTP_URL to the server name Hostinger shows in your FTP details, not your own domain or an IP address.');
   process.exit(1);
 } finally {
   client.close();

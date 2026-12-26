@@ -42,10 +42,10 @@ npm run lint
 
 ## Deployment
 
-The site deploys to Hostinger via FTP:
+The site deploys to Hostinger over encrypted FTP (FTPS):
 
 ```sh
-# Build + deploy to rahulohri.com via FTP
+# Build + deploy to rahulohri.com via FTPS
 npm run deploy
 ```
 
